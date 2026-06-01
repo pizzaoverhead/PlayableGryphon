@@ -1,3 +1,5 @@
+[Title image](https://github.com/pizzaoverhead/PlayableGryphon/blob/main/Images/PlayableGryphon.png?raw=true)
+
 # PlayableGryphon
 A mod for Sky Rogue using BepInEx that allows the player to fly the Gryphon transport aircraft.
 
